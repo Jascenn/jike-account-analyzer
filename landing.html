@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!--
+  [INPUT]: 页面脚本和浏览器时钟。
+  [OUTPUT]: 介绍页及版权署名。
+  [POS]: 即刻账号分析工具介绍页。
+  [PROTOCOL]: Update this header on change, then check AGENTS.md
+-->
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
@@ -198,10 +204,14 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© 2023 即刻账号分析工具 | 本工具仅用于学习和研究目的</p>
+                <p>© <span id="copyright-years">2023</span> 即刻账号分析工具 | 本工具仅用于学习和研究目的</p>
             </div>
         </footer>
     </div>
+    <script>
+        const year = new Date().getFullYear();
+        if (year > 2023) document.getElementById('copyright-years').textContent = `2023–${year}`;
+    </script>
     <script src="js/landing.js"></script>
 </body>
 </html>

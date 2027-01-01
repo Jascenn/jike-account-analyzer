@@ -4,6 +4,10 @@ All notable changes to this project are documented here.
 
 ## Unreleased
 
+### Fixed
+
+- Both the analysis and introduction pages now show the current copyright year.
+
 ### Added
 
 - Repository governance guidance, ownership, and Issue templates.
